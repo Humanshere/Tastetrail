@@ -1,0 +1,14 @@
+beautifulsoup4
+certifi
+charset-normalizer
+colorama
+crayons
+idna
+numpy
+pandas
+pymongo
+pytz
+requests
+selenium
+termcolor
+webdriver-manager
